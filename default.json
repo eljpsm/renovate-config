@@ -25,6 +25,14 @@
       "matchCurrentVersion": "/^v?0\\./",
       "groupName": "pre-1.0 dependencies",
       "automerge": false
+    },
+    {
+      "description": "Automerge mise tools, pre-1.0 ones too, as each repository's checks test them. Their own group keeps updates that can't automerge from holding them back",
+      "matchManagers": ["mise"],
+      "matchDepTypes": ["tools"],
+      "matchUpdateTypes": ["minor", "patch"],
+      "groupName": "mise tools",
+      "automerge": true
     }
   ],
   "vulnerabilityAlerts": {
